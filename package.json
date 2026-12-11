@@ -1,6 +1,6 @@
 {
     "name": "data-element-explorer",
-    "version": "0.1.0",
+    "version": "1.0.0",
     "description": "Browse DHIS2 data elements and attach notes to them",
     "license": "BSD-3-Clause",
     "private": true,
